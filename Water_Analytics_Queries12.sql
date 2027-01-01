@@ -1,0 +1,2 @@
+ALTER TABLE Complaints
+MODIFY `Date` VARCHAR(20);

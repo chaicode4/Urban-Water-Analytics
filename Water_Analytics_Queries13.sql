@@ -1,0 +1,2 @@
+ALTER TABLE Complaints
+MODIFY Complaint_ID VARCHAR(20);

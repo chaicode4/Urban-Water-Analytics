@@ -1,0 +1,1 @@
+SHOW CREATE TABLE Water_Distribution;

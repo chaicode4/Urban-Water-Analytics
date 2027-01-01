@@ -1,0 +1,2 @@
+ALTER TABLE Water_Production
+MODIFY Date VARCHAR(20);
