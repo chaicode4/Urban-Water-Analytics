@@ -1,0 +1,13 @@
+Project Title: Urban Water Supply Analytics
+
+Tools: MySQL, Excel, Power BI
+
+Objective: Analyze water production, distribution, consumption and customer complaints.
+
+Key Findings:
+- Total Production: 5.24 Million Litres
+- Total Supply: 2.93 Million Litres
+- Total Consumption: 2.73 Million Litres
+- Distribution Gap: 200,000 Litres
+- Total Complaints: 6
+- Pending Complaints: 3
